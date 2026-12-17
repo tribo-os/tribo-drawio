@@ -1,0 +1,21 @@
+{
+  "nome": "Tribo Draw.io",
+  "versao": "32.8.8",
+  "categoria": "Desenvolvimento",
+  "descricao": "Editor profissional offline de diagramas UML 2.5, ER, C4, BPMN, fluxogramas e arquitetura de software, integrado ao Workspace do Saci.",
+  "licenca": "Apache-2.0",
+  "schema": 1,
+  "uuid": "4da6f640-3e84-56c6-be5f-7c306abc969e",
+  "id": "tribo-os--4da6f6403e8456c6be5f7c306abc969e",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": [
+    "application/xml",
+    "image/svg+xml"
+  ]
+}

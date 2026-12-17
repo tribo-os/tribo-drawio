@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="dr-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ea580c"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#dr-bg)"/>
+  <!-- Linhas de conexão -->
+  <path d="M64 46V64M64 64H36V76M64 64H92V76" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Nó topo -->
+  <rect x="44" y="22" width="40" height="26" rx="6" fill="#ffffff"/>
+  <!-- Nós base -->
+  <rect x="18" y="76" width="36" height="26" rx="6" fill="#ffffff"/>
+  <rect x="74" y="76" width="36" height="26" rx="6" fill="#ffffff"/>
+</svg>
